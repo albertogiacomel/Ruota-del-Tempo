@@ -120,10 +120,10 @@ const App: React.FC = () => {
                   <div className={`absolute top-1 md:top-2 bottom-1 md:bottom-2 w-[calc(50%-1.5rem)] md:w-[calc(50%-2.5rem)] rounded-xl md:rounded-[2rem] border-[3px] md:border-[5px] border-black transition-all duration-500 ease-in-out shadow-comic-sm ${mode === GameMode.DAYS ? 'left-1 md:left-2 bg-comic-yellow' : 'left-[50%] translate-x-2 md:translate-x-4 bg-comic-cyan'}`} />
                   <button onClick={() => { setMode(GameMode.DAYS); audioService.speakWithGemini(t.days, language); }} className="flex-1 relative z-10 h-full flex items-center justify-center gap-2 md:gap-6 transition-transform active:scale-95">
                     <div className={`bg-white p-1.5 md:p-3 rounded-full border-[2px] md:border-[4px] border-black transition-all ${mode === GameMode.DAYS ? 'scale-110 rotate-6' : 'scale-90 opacity-40'}`}><Sun className="w-6 h-6 md:w-12 md:h-12 text-orange-500" /></div>
-                    <span className={`font-heading text-xl md:text-5xl uppercase transition-all ${mode === GameMode.DAYS ? 'text-black' : (theme === 'dark' ? 'text-slate-400' : 'opacity-30')}`}>{t.days}</span>
+                    <span className={`font-heading text-xl md:text-5xl uppercase transition-all ${mode === GameMode.DAYS ? 'text-black' : (theme === 'dark' ? 'text-slate-300' : 'text-slate-600')}`}>{t.days}</span>
                   </button>
                   <button onClick={() => { setMode(GameMode.MONTHS); audioService.speakWithGemini(t.months, language); }} className="flex-1 relative z-10 h-full flex items-center justify-center gap-2 md:gap-6 transition-transform active:scale-95">
-                    <span className={`font-heading text-xl md:text-5xl uppercase transition-all ${mode === GameMode.MONTHS ? 'text-white text-outline-thin' : (theme === 'dark' ? 'text-slate-400' : 'opacity-30')}`}>{t.months}</span>
+                    <span className={`font-heading text-xl md:text-5xl uppercase transition-all ${mode === GameMode.MONTHS ? 'text-white text-outline-thin' : (theme === 'dark' ? 'text-slate-300' : 'text-slate-600')}`}>{t.months}</span>
                     <div className={`bg-white p-1.5 md:p-3 rounded-full border-[2px] md:border-[4px] border-black transition-all ${mode === GameMode.MONTHS ? 'scale-110 -rotate-6' : 'scale-90 opacity-40'}`}><Calendar className="w-6 h-6 md:w-12 md:h-12 text-blue-500" /></div>
                   </button>
                 </div>
